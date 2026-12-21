@@ -24,7 +24,7 @@ into one score, because two different surfaces aren't one number.
 pip install "git+https://github.com/sezsim/project-one.git"
 ```
 
-Add `[yaml]` for YAML input. Python 3.9+, no other dependencies.
+Add `[yaml]` for YAML input. Python 3.10+, no other dependencies.
 
 ## Usage
 
