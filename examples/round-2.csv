@@ -1,0 +1,8 @@
+id,title,scope,area,severity,effort,status,heuristic,recommendation,evidence,tags
+P-01,Checkout button has 2.1:1 contrast on mobile,product,Accessibility,major,low,fixed,WCAG 1.4.3,Use the primary token (#0B57D0) for the button fill,https://example.com/shots/p-01.png,a11y;mobile
+P-02,No confirmation before deleting a saved address,product,Error prevention,blocker,low,fixed,Error prevention,Add an undo toast or a confirm dialog,https://example.com/shots/p-02.png,
+P-03,Search shows no results state with no next step,product,Navigation,major,medium,open,Help users recover,Suggest related categories in the empty state,,
+P-05,Session timeout drops the cart without warning,product,Error prevention,blocker,medium,open,Error prevention,Warn one minute before timeout and keep the cart,,
+W-01,Hero CTA below the fold on 1366x768,website,Visual hierarchy,major,low,in_progress,Visibility of system status,Reduce hero height and move CTA up,https://example.com/shots/w-01.png,
+W-02,Footer links use 11px text,website,Accessibility,minor,low,fixed,WCAG 1.4.4,Raise to 14px minimum,,a11y
+W-03,Pricing page mixes monthly and yearly prices,website,Consistency,minor,medium,open,Consistency and standards,Add a single billing toggle,,

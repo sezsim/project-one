@@ -1,0 +1,16 @@
+findings:
+  - id: A-01
+    title: Form errors only shown in red text
+    scope: product
+    area: Accessibility
+    severity: major
+    effort: low
+    heuristic: WCAG 1.4.1
+    recommendation: Add an icon and an error message tied to the field with aria-describedby
+    tags: [a11y, forms]
+  - id: A-02
+    title: Onboarding has seven steps with no progress indicator
+    scope: product
+    area: Cognitive load
+    severity: minor
+    effort: medium
