@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditkit"
+version = "0.1.0"
+description = "Turn UX audit findings (CSV, JSON, YAML) into consistent reports and compare audit rounds."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "sezsim" }]
+keywords = ["ux", "audit", "accessibility", "heuristic-evaluation", "report"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6"]
+dev = ["pytest>=7", "PyYAML>=6", "ruff>=0.5"]
+
+[project.scripts]
+auditkit = "auditkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sezsim/project-one"
+Issues = "https://github.com/sezsim/project-one/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
